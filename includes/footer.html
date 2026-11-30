@@ -1,1 +1,151 @@
-xx
+
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- Academic Identity -->
+            <div class="footer-about">
+
+                <h2 class="footer-name">
+                    Seni Senjaya
+                </h2>
+
+                <p class="footer-tagline">
+                    Plant Systematics &amp; Evolution
+                </p>
+
+                <p>
+                    PhD Researcher<br>
+                    Department of Botany<br>
+                    University of British Columbia<br>
+                    Vancouver, Canada
+                </p>
+
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+
+                <h2>Explore</h2>
+
+                <ul>
+                    <li>
+                        <a href="{{ '/about.html' | relative_url }}">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="{{ '/research.html' | relative_url }}">
+                            Research
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="{{ '/publications.html' | relative_url }}">
+                            Publications
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="{{ '/blog.html' | relative_url }}">
+                            Field Notes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="{{ '/contact.html' | relative_url }}">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <!-- Academic Profiles -->
+            <div class="footer-connect">
+
+                <h2>Connect</h2>
+
+                <div class="social-links">
+
+                    {% if site.email %}
+                    <a href="mailto:{{ site.email }}"
+                       aria-label="Email">
+                        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        Email
+                    </a>
+                    {% endif %}
+
+                    {% if site.google_scholar %}
+                    <a href="{{ site.google_scholar }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-google-scholar" aria-hidden="true"></i>
+                        Google Scholar
+                    </a>
+                    {% endif %}
+
+                    {% if site.orcid %}
+                    <a href="{{ site.orcid }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-orcid" aria-hidden="true"></i>
+                        ORCID
+                    </a>
+                    {% endif %}
+
+                    {% if site.researchgate %}
+                    <a href="{{ site.researchgate }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-researchgate" aria-hidden="true"></i>
+                        ResearchGate
+                    </a>
+                    {% endif %}
+
+                    {% if site.linkedin %}
+                    <a href="{{ site.linkedin }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                        LinkedIn
+                    </a>
+                    {% endif %}
+
+                    <a href="https://github.com/senisenjaya"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; {{ site.time | date: "%Y" }} Seni Senjaya.
+                All rights reserved.
+            </p>
+
+            <p>
+                Built with
+                <a href="https://jekyllrb.com/">Jekyll</a>
+                &amp; hosted on
+                <a href="https://pages.github.com/">GitHub Pages</a>.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
