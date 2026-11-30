@@ -4,92 +4,416 @@ title: Research
 permalink: /research.html
 ---
 
-<style>
-.research-section {
-  margin: 3rem 0;
-}
+<div class="research-page">
 
-.research-section h2 {
-  margin-bottom: 1rem;
-}
+  <!-- Research overview -->
 
-.research-img {
-  width: 100%;
-  max-width: 700px;
-  display: block;
-  margin: 1rem auto;
-  border-radius: 6px;
-}
+  <div class="research-overview">
 
-.research-text {
-  max-width: 850px;
-  margin: 0 auto;
-  line-height: 1.7;
-}
+    <h1>Research</h1>
 
-.pub-list {
-  max-width: 850px;
-  margin: 1rem auto 0;
-}
-</style>
-
-<div class="research-section">
-  <h2>Phylogenetics of Zingiberaceae</h2>
-  <div class="research-figures">
-    <img src="/images/IMG_0041.JPG" alt="Figure 1">
-    <img src="/images/IMG_0046.JPG" alt="Figure 2">
-    <img src="/images/P1012701.JPG" alt="Figure 3">
-    <img src="/images/P6290063.JPG" alt="Figure 4">
-  </div>
-
-  <div class="research-text">
-    <p>
-      My research investigates evolutionary relationships within the ginger family
-      (<em>Zingiberaceae</em>), particularly the genus _Hellwigia_, using DNA marker data and phylogenomic datasets. The goal is to provide a robust phylogenetic framework that can serve as a foundation for taxonomic revision and for analyzing trait evolution within the group. 
+    <p class="research-lead">
+      Diversity and evolution of tropical plants,
+      with a particular focus on the ginger family
+      (Zingiberaceae).
     </p>
-  </div>
-  <div class="pub-list">
-    <strong>Relevant publications:</strong>
-    <ul>
-      <li>Senjaya SK, Poulsen AD, Ardiyani M, Cronk QCB. 2025. Reinstatement of Hellwigia Warb. (Zingiberaceae) and its molecular and morphological delimitation. PhytoKeys 261: 233–273.</li>
-    </ul>
-  </div>
-</div>
 
-<div class="research-section">
-  <h2>Sexual System Diversity and Evolution</h2>
-  <img src="/images/your-image-2.jpg" alt="Sexual systems" class="research-img">
-  <div class="research-text">
     <p>
-      My work explores the diversity and evolution of sexual systems in
-      <em>Zingiberaceae</em>. I combine phylogenetic analyses with population-level
-      data on gender expression to better understand how reproductive systems evolve
-      in this group.
+      My research focuses on understanding the diversity
+      and evolutionary history of Zingiberaceae through
+      an integration of taxonomy, molecular phylogenetics, and
+      comparative biology.
     </p>
-  </div>
-  <div class="pub-list">
-    <strong>Relevant publications:</strong>
-    <ul>
-      <li>paper 1</li>
-    </ul>
-  </div>
-</div>
 
-<div class="research-section">
-  <h2>Pollination Biology</h2>
-  <img src="/images/RCNX1929.JPG" alt="Pollination biology" class="research-img">
-  <div class="research-text">
     <p>
-      My current work focuses on gathering empirical data on pollination systems
-      in <em>Zingiberaceae</em> to identify pollination syndromes within the group
-      and to better understand how pollination influences reproductive strategies
-      and diversification.
+      I am particularly interested in how phylogenetic
+      relationships can inform our understanding of
+      floral diversity, sexual systems, and pollination
+      strategies within the family. My research is
+      organized around two interconnected themes:
+      systematics and trait evolution.
     </p>
+
+    <nav class="research-navigation">
+
+      <a href="#systematics">
+        Systematics of Gingers
+      </a>
+
+      <a href="#trait-evolution">
+        Trait Diversity &amp; Evolution
+      </a>
+
+    </nav>
+
   </div>
-  <div class="pub-list">
-    <strong>Relevant publications:</strong>
-    <ul>
-      <li>paper 1</li>
-    </ul>
-  </div>
+
+
+  <!-- RESEARCH THEME 1 -->
+
+  <section class="research-section" id="systematics">
+
+    <span class="eyebrow">Research Theme 01</span>
+
+    <h2>Systematics of Gingers</h2>
+
+    <div class="research-figures">
+
+      <img
+        src="{{ '/images/IMG_0041.JPG' | relative_url }}"
+        alt="Morphological diversity of gingers"
+        loading="lazy">
+
+      <img
+        src="{{ '/images/IMG_0046.JPG' | relative_url }}"
+        alt="Ginger morphology"
+        loading="lazy">
+
+      <img
+        src="{{ '/images/P1012701.JPG' | relative_url }}"
+        alt="Botanical diversity of Zingiberaceae"
+        loading="lazy">
+
+      <img
+        src="{{ '/images/P6290063.JPG' | relative_url }}"
+        alt="Species diversity of gingers"
+        loading="lazy">
+
+    </div>
+
+    <p class="research-caption">
+      Morphological diversity within Zingiberaceae.
+    </p>
+
+    <div class="research-text">
+
+      <p>
+        Understanding species diversity and evolutionary
+        relationships is fundamental to investigating
+        the evolution of biological traits.
+        My systematic research focuses on documenting
+        species diversity, clarifying taxonomic boundaries,
+        and reconstructing phylogenetic relationships
+        within Zingiberaceae.
+      </p>
+
+      <p>
+        I integrate morphological evidence with molecular
+        markers and phylogenomic datasets, with a
+        particular focus on the genus <em>Hellwigia</em>.
+        Through this integrative approach, I aim to
+        improve our understanding of species and generic
+        delimitation and contribute to a classification
+        that reflects evolutionary relationships.
+      </p>
+
+      <p>
+        A major goal of this research is to establish
+        a robust phylogenetic framework that provides
+        a foundation for taxonomic revision and
+        comparative investigations of trait evolution
+        within the ginger family.
+      </p>
+
+      <div class="research-objectives">
+
+        <h3>Research questions</h3>
+
+        <ul>
+
+          <li>
+            How are species and genera within
+            Zingiberaceae evolutionarily related?
+          </li>
+
+          <li>
+            How can morphological and molecular evidence
+            inform species and generic delimitation?
+          </li>
+
+          <li>
+            How can phylogenetic relationships improve
+            our understanding of morphological diversity
+            and classification?
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="research-keywords">
+
+        <span>Taxonomy</span>
+        <span>Systematics</span>
+        <span>Species Diversity</span>
+        <span>Molecular Phylogenetics</span>
+        <span>Phylogenomics</span>
+
+      </div>
+
+      <div class="research-publications">
+
+        <h3>Selected Publication</h3>
+
+        <p>
+          <strong>Senjaya SK</strong>, Poulsen AD,
+          Ardiyani M, Cronk QCB. 2025.
+          Reinstatement of <em>Hellwigia</em> Warb.
+          (Zingiberaceae) and its molecular and
+          morphological delimitation.
+          <em>PhytoKeys</em> 261: 233–273.
+        </p>
+
+        <a class="research-link"
+           href="{{ '/publications.html' | relative_url }}">
+          View all publications &rarr;
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- RESEARCH THEME 2 -->
+
+  <section class="research-section" id="trait-evolution">
+
+    <span class="eyebrow">Research Theme 02</span>
+
+    <h2>Trait Diversity &amp; Evolution</h2>
+
+    <div class="research-text">
+
+      <p>
+        The remarkable diversity of floral morphology
+        and reproductive strategies in Zingiberaceae
+        provides an opportunity to investigate the
+        evolution of reproductive traits in flowering
+        plants.
+      </p>
+
+      <p>
+        Building on phylogenetic frameworks, my research
+        investigates patterns of trait diversity and
+        evolutionary transitions within the family.
+        I am particularly interested in the diversity
+        and evolution of sexual and pollination systems,
+        and how these systems are associated with
+        variation in floral traits.
+      </p>
+
+      <p>
+        I combine comparative phylogenetic analyses
+        with population-level observations and empirical
+        data on reproductive biology to investigate
+        the evolutionary relationships among these
+        characteristics.
+      </p>
+
+    </div>
+
+
+    <!-- Sexual system evolution -->
+
+    <div class="research-subsection" id="sexual-systems">
+
+      <h3>Sexual System Diversity and Evolution</h3>
+
+      <div class="research-feature">
+
+        <figure class="research-feature-image">
+
+          <img
+            src="{{ '/images/1751500830761.JPG' | relative_url }}"
+            alt="Floral morphology of gingers"
+            loading="lazy">
+
+          <figcaption>
+            Floral diversity in Zingiberaceae.
+          </figcaption>
+
+        </figure>
+
+        <div class="research-feature-text">
+
+          <p>
+            My research explores the diversity,
+            distribution, and evolutionary history
+            of sexual systems within Zingiberaceae.
+          </p>
+
+          <p>
+            I am particularly interested in variation
+            in gender expression, evolutionary transitions
+            among sexual systems, and the associations
+            between sexual systems and pollinators.
+          </p>
+
+          <p>
+            By combining population-level observations
+            with phylogenetic comparative approaches,
+            I aim to better understand the evolutionary
+            patterns underlying reproductive diversity
+            within the family.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Pollination biology -->
+
+    <div class="research-subsection" id="pollination">
+
+      <h3>Pollination Biology and Floral Evolution</h3>
+
+      <div class="research-feature">
+
+        <figure class="research-feature-image">
+
+          <img
+            src="{{ '/images/RCNX1929.JPG' | relative_url }}"
+            alt="Pollination observations in gingers"
+            loading="lazy">
+
+          <figcaption>
+            Investigating plant–pollinator interactions
+            in Zingiberaceae.
+          </figcaption>
+
+        </figure>
+
+        <div class="research-feature-text">
+
+          <p>
+            My research investigates the diversity
+            of pollination systems in Zingiberaceae
+            through empirical observations of floral
+            visitors and plant–pollinator interactions.
+          </p>
+
+          <p>
+            I aim to identify patterns of association
+            between floral traits and pollinators,
+            evaluate pollination syndromes, and
+            investigate their evolutionary history
+            within the family.
+          </p>
+
+          <p>
+            Integrating pollination data with
+            phylogenetic relationships and floral
+            characteristics allows me to explore
+            how pollination systems are associated
+            with the evolution of reproductive
+            strategies and floral diversity.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="research-keywords">
+
+      <span>Trait Evolution</span>
+      <span>Floral Diversity</span>
+      <span>Sexual Systems</span>
+      <span>Gender Expression</span>
+      <span>Pollination Ecology</span>
+      <span>Phylogenetic Comparative Methods</span>
+
+    </div>
+
+  </section>
+
+
+  <!-- Research approaches -->
+
+  <section class="research-section">
+
+    <h2>Research Approaches</h2>
+
+    <div class="methods-grid">
+
+      <div class="method-card">
+
+        <h3>Taxonomy &amp; Morphology</h3>
+
+        <p>
+          Documentation of species diversity,
+          morphological characterization,
+          species delimitation, and taxonomic revision.
+        </p>
+
+      </div>
+
+      <div class="method-card">
+
+        <h3>Molecular Phylogenetics</h3>
+
+        <p>
+          Molecular markers and phylogenomic datasets
+          to reconstruct evolutionary relationships
+          and investigate diversification.
+        </p>
+
+      </div>
+
+      <div class="method-card">
+
+        <h3>Phylogenetic Comparative Biology</h3>
+
+        <p>
+          Comparative approaches to investigate
+          evolutionary transitions and associations
+          among floral and reproductive traits.
+        </p>
+
+      </div>
+
+      <div class="method-card">
+
+        <h3>Field Ecology</h3>
+
+        <p>
+          Population-level observations of gender
+          expression, reproductive biology, floral
+          visitors, and plant–pollinator interactions.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Collaboration -->
+
+  <section class="research-collaboration">
+
+    <h2>Research Collaboration</h2>
+
+    <p>
+      I welcome opportunities for collaboration
+      in tropical plant systematics, taxonomy,
+      reproductive biology, and evolutionary ecology,
+      particularly within Zingiberaceae.
+    </p>
+
+    <a class="home-link"
+       href="{{ '/contact.html' | relative_url }}">
+      Get in touch &rarr;
+    </a>
+
+  </section>
+
 </div>
