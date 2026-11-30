@@ -1,1 +1,186 @@
 
+---
+layout: default
+---
+
+<article class="blog-post">
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="{{ '/blog.html' | relative_url }}">Field Notes</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Article</span>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="post-header">
+
+        {% if page.categories.size > 0 %}
+        <div class="post-categories">
+            {% for category in page.categories %}
+            <span class="category-label">
+                {{ category | escape }}
+            </span>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <h1 class="post-title">{{ page.title | escape }}</h1>
+
+        {% if page.description %}
+        <p class="post-description">
+            {{ page.description | escape }}
+        </p>
+        {% endif %}
+
+        <div class="post-meta">
+
+            <span class="post-author">
+                <i class="fa-regular fa-user" aria-hidden="true"></i>
+                {{ page.author | default: "Seni Senjaya" | escape }}
+            </span>
+
+            <span class="post-date">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                <time datetime="{{ page.date | date_to_xmlschema }}">
+                    {{ page.date | date: "%B %d, %Y" }}
+                </time>
+            </span>
+
+            <span class="reading-time">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                {% assign words = content | strip_html | number_of_words %}
+                {% assign minutes = words | plus: 199 | divided_by: 200 | at_least: 1 %}
+                {{ minutes }} min read
+            </span>
+
+        </div>
+
+    </header>
+
+    <!-- Featured Image -->
+    {% if page.image %}
+    <figure class="post-featured-image">
+
+        <img src="{{ page.image | relative_url }}"
+             alt="{{ page.image_alt | default: page.title | escape }}"
+             fetchpriority="high">
+
+        {% if page.image_caption %}
+        <figcaption>
+            {{ page.image_caption | markdownify }}
+        </figcaption>
+        {% endif %}
+
+    </figure>
+    {% endif %}
+
+    <!-- Article Content -->
+    <div class="post-content">
+        {{ content }}
+    </div>
+
+    <!-- Tags -->
+    {% if page.tags.size > 0 %}
+    <div class="post-tags">
+
+        <h2>Topics</h2>
+
+        {% for tag in page.tags %}
+        <span class="tag">
+            #{{ tag | escape }}
+        </span>
+        {% endfor %}
+
+    </div>
+    {% endif %}
+
+    <!-- Share Article -->
+    <section class="post-share">
+
+        <h2>Share this article</h2>
+
+        <div class="share-links">
+
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}"
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                LinkedIn
+            </a>
+
+            <a href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}&amp;url={{ page.url | absolute_url | url_encode }}"
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                Share
+            </a>
+
+            <a href="mailto:?subject={{ page.title | uri_escape }}&amp;body={{ page.url | absolute_url | uri_escape }}">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                Email
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Author Information -->
+    <section class="author-box">
+
+        <div class="author-information">
+
+            <span class="eyebrow">ABOUT THE AUTHOR</span>
+
+            <h2>Seni Senjaya</h2>
+
+            <p>
+                PhD researcher in Botany at the University of
+                British Columbia, interested in plant systematics,
+                evolutionary biology, and the diversity of
+                Zingiberaceae.
+            </p>
+
+            <a href="{{ '/about.html' | relative_url }}">
+                More about me &rarr;
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Previous and Next Articles -->
+    <nav class="post-navigation" aria-label="Article navigation">
+
+        {% if page.previous %}
+        <a class="previous-post"
+           href="{{ page.previous.url | relative_url }}">
+
+            <span>&larr; Previous article</span>
+            <strong>{{ page.previous.title | escape }}</strong>
+
+        </a>
+        {% endif %}
+
+        {% if page.next %}
+        <a class="next-post"
+           href="{{ page.next.url | relative_url }}">
+
+            <span>Next article &rarr;</span>
+            <strong>{{ page.next.title | escape }}</strong>
+
+        </a>
+        {% endif %}
+
+    </nav>
+
+    <div class="back-to-blog">
+        <a href="{{ '/blog.html' | relative_url }}" class="button">
+            &larr; Back to Field Notes
+        </a>
+    </div>
+
+</article>
+
