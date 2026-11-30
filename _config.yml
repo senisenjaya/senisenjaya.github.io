@@ -1,9 +1,41 @@
-title: Seni Senjaya
-description: 
-theme: jekyll-theme-cayman
 
+title: "Seni Senjaya"
+
+description: >-
+  Personal academic website of Seni Senjaya,
+  PhD candidate in Botany at the University of
+  British Columbia.
+
+url: "https://senisenjaya.github.io"
+baseurl: ""
+lang: "en"
+
+author: "Seni Senjaya"
+
+# Academic profiles
+# Insert your actual email and profile URLs.
+email: ""
+google_scholar: ""
+orcid: ""
+researchgate: ""
+linkedin: ""
+
+# Blog settings
+permalink: /blog/:year/:month/:day/:title/
+
+markdown: kramdown
+highlighter: rouge
+
+# Default layouts
 defaults:
   - scope:
       path: ""
     values:
       layout: default
+
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: "Seni Senjaya"
