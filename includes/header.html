@@ -1,1 +1,66 @@
-XX
+<header class="site-header">
+
+    <div class="container header-inner">
+
+        <!-- Website Branding -->
+        <a class="site-brand" href="{{ '/' | relative_url }}">
+
+            <span class="site-name">
+                {{ site.title | default: "Seni Senjaya" | escape }}
+            </span>
+
+            <span class="site-tagline">
+                Plant Systematics &amp; Evolution
+            </span>
+
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="site-navigation">
+
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+
+        </button>
+
+        <!-- Navigation -->
+        <nav id="site-navigation"
+             class="site-nav"
+             aria-label="Main navigation">
+
+            {% assign nav_items = "Home|/;About|/about.html;Research|/research.html;Publications|/publications.html;Field Notes|/blog.html;Contact|/contact.html" | split: ";" %}
+
+            {% for item in nav_items %}
+
+                {% assign nav = item | split: "|" %}
+                {% assign nav_title = nav[0] %}
+                {% assign nav_url = nav[1] %}
+                {% assign is_active = false %}
+
+                {% if page.url == nav_url %}
+                    {% assign is_active = true %}
+                {% endif %}
+
+                {% if nav_title == "Field Notes" and page.layout == "post" %}
+                    {% assign is_active = true %}
+                {% endif %}
+
+                <a href="{{ nav_url | relative_url }}"
+                   class="nav-link{% if is_active %} active{% endif %}"
+                   {% if is_active %}aria-current="{% if page.url == nav_url %}page{% else %}location{% endif %}"{% endif %}>
+
+                    {{ nav_title }}
+
+                </a>
+
+            {% endfor %}
+
+        </nav>
+
+    </div>
+
+</header>
+
