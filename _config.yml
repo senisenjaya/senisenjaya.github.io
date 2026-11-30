@@ -21,15 +21,10 @@ researchgate: ""
 linkedin: ""
 
 # Blog settings
-permalink: /blog/:year/:month/:day/:title/
-
-markdown: kramdown
-highlighter: rouge
-
-# Default layouts
 defaults:
   - scope:
       path: ""
+      type: pages
     values:
       layout: default
 
@@ -38,4 +33,8 @@ defaults:
       type: posts
     values:
       layout: post
+      permalink: /blog/:year/:month/:day/:title/
       author: "Seni Senjaya"
+
+markdown: kramdown
+highlighter: rouge
