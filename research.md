@@ -59,31 +59,31 @@ permalink: /research.html
 
     <div class="research-figures">
 
-      <img
-        src="{{ '/images/IMG_0041.JPG' | relative_url }}"
-        alt="Morphological diversity of gingers"
-        loading="lazy">
+  <img
+    src="{{ '/images/IMG_0041.JPG' | relative_url }}"
+    alt="Morphological diversity of gingers"
+    loading="lazy">
 
-      <img
-        src="{{ '/images/IMG_0046.JPG' | relative_url }}"
-        alt="Ginger morphology"
-        loading="lazy">
+  <img
+    src="{{ '/images/IMG_0046.JPG' | relative_url }}"
+    alt="Ginger morphology"
+    loading="lazy">
 
-      <img
-        src="{{ '/images/P1012701.JPG' | relative_url }}"
-        alt="Botanical diversity of Zingiberaceae"
-        loading="lazy">
+  <img
+    src="{{ '/images/P1012701.JPG' | relative_url }}"
+    alt="Botanical diversity of Zingiberaceae"
+    loading="lazy">
 
-      <img
-        src="{{ '/images/P6290063.JPG' | relative_url }}"
-        alt="Species diversity of gingers"
-        loading="lazy">
+  <img
+    src="{{ '/images/P6290063.JPG' | relative_url }}"
+    alt="Species diversity of gingers"
+    loading="lazy">
 
-    </div>
+</div>
 
-    <p class="research-caption">
-      Morphological diversity within Zingiberaceae.
-    </p>
+<p class="research-caption">
+  Morphological diversity within Zingiberaceae.
+</p>
 
     <div class="research-text">
 
