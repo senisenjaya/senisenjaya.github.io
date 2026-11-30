@@ -1822,5 +1822,30 @@ textarea {
     }
 }
 
+/* Sexual system research image */
+
+#sexual-systems .research-feature-image img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+#sexual-systems .research-feature {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    #sexual-systems .research-feature {
+        grid-template-columns: 1fr;
+    }
+}
 
 /* END OF STYLESHEET */
