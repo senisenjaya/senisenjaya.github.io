@@ -1,6 +1,8 @@
+
 ---
 layout: default
 title: Home
+permalink: /
 ---
 
 <div class="home-text">
