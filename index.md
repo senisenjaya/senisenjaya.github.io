@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Home
-banner: /images/P8153393.JPG
 ---
 
 <div class="home-text">
@@ -31,18 +30,22 @@ banner: /images/P8153393.JPG
 <div class="research-item">
 <a href="/research.html#systematics">
 <img src="/images/1751500830761.JPG" alt="Systematics and evolution">
+     alt="Seni Senjaya"
+     class="home-image">
 <h3>Systematics of Ginger</h3>
 </a>
 </div>
 <div class="research-item">
 <a href="/research.html#trait-evolution">
-<img src="/images/RCNX1927.JPG" alt="Trait diversity and evolution">
+  <img src="/images/RCNX1927.JPG" alt="Trait diversity and evolution">
+     alt="Seni Senjaya"
+     class="home-image">
 <h3>Trait Diversity &amp; Evolution</h3>
 </a>
 </div>
 </div>
 </div>
-
+     
 
   <div style="text-align: center;">
 
